@@ -22,6 +22,7 @@ export function toSearchQuery(input: string): string | null {
 export async function searchArticleIds({
   query,
   companySlug,
+  category,
   tag,
   bookmarkedBy,
   skip,
@@ -29,12 +30,14 @@ export async function searchArticleIds({
 }: {
   query: string;
   companySlug?: string;
+  category?: string;
   tag?: string;
   bookmarkedBy?: string;
   skip: number;
   take: number;
 }): Promise<{ ids: string[]; total: number }> {
   const company = companySlug ?? null;
+  const blogCategory = category ?? null;
   const tagFilter = tag ?? null;
   const visitor = bookmarkedBy ?? null;
 
@@ -43,6 +46,7 @@ export async function searchArticleIds({
       SELECT a.id FROM "Article" a JOIN "Company" c ON c.id = a."companyId"
       WHERE a."searchVector" @@ to_tsquery('english', ${query})
         AND (${company}::text IS NULL OR c.slug = ${company})
+        AND (${blogCategory}::text IS NULL OR c.category = ${blogCategory})
         AND (${tagFilter}::text IS NULL OR ${tagFilter} = ANY(a.tags))
         AND (${visitor}::text IS NULL OR EXISTS (
           SELECT 1 FROM "UserBookmark" b WHERE b."articleId" = a.id AND b."userId" = ${visitor}))
@@ -52,6 +56,7 @@ export async function searchArticleIds({
       SELECT count(*) FROM "Article" a JOIN "Company" c ON c.id = a."companyId"
       WHERE a."searchVector" @@ to_tsquery('english', ${query})
         AND (${company}::text IS NULL OR c.slug = ${company})
+        AND (${blogCategory}::text IS NULL OR c.category = ${blogCategory})
         AND (${tagFilter}::text IS NULL OR ${tagFilter} = ANY(a.tags))
         AND (${visitor}::text IS NULL OR EXISTS (
           SELECT 1 FROM "UserBookmark" b WHERE b."articleId" = a.id AND b."userId" = ${visitor}))`,

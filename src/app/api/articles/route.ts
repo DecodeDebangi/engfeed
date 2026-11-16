@@ -63,6 +63,7 @@ export async function GET(request: NextRequest) {
     const page = Math.max(1, parseInt(searchParams.get('page') || '1', 10));
     const limit = Math.min(100, Math.max(1, parseInt(searchParams.get('limit') || '20', 10)));
     const companySlug = searchParams.get('company') || undefined;
+    const category = searchParams.get('category') || undefined;
     const tag = searchParams.get('tag') || undefined;
     const search = searchParams.get('search')?.trim() || undefined;
     const searchQuery = search ? toSearchQuery(search) : null;
@@ -72,7 +73,7 @@ export async function GET(request: NextRequest) {
     const showAllKinds = searchParams.get('kinds') === 'all';
 
     // Construct Redis Cache Key based on query params
-    const cacheKey = `api:articles:p${page}:l${limit}:c${companySlug || 'all'}:t${tag || 'all'}:s${search || 'none'}:sort${sort}:k${showAllKinds}`;
+    const cacheKey = `api:articles:p${page}:l${limit}:c${companySlug || 'all'}:cat${category || 'all'}:t${tag || 'all'}:s${search || 'none'}:sort${sort}:k${showAllKinds}`;
 
     // Check Redis cache first (skip for bookmarked query to guarantee instant updates)
     if (!bookmarkedOnly) {
@@ -96,8 +97,8 @@ export async function GET(request: NextRequest) {
     // Build Prisma filter clauses
     const whereClause: any = {};
 
-    if (companySlug) {
-      whereClause.company = { slug: companySlug };
+    if (companySlug || category) {
+      whereClause.company = { ...(companySlug ? { slug: companySlug } : {}), ...(category ? { category } : {}) };
     }
 
     if (tag) {
@@ -124,6 +125,7 @@ export async function GET(request: NextRequest) {
         ? await searchArticleIds({
             query: searchQuery,
             companySlug,
+            category,
             tag,
             bookmarkedBy: bookmarkedOnly ? userId : undefined,
             skip,

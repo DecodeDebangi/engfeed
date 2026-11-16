@@ -111,6 +111,7 @@ export const EditorialEngFeedDashboard: React.FC = () => {
       if (debouncedSearch) params.set('search', debouncedSearch);
       if (selectedTag) params.set('tag', selectedTag);
       if (selectedCompanySlug) params.set('company', selectedCompanySlug);
+      if (selectedCategory) params.set('category', selectedCategory);
       if (activeView === 'bookmarks') params.set('bookmarked', 'true');
 
       const res = await fetch(`/api/articles?${params.toString()}`, { cache: 'no-store' });
@@ -136,7 +137,7 @@ export const EditorialEngFeedDashboard: React.FC = () => {
     } finally {
       setLoading(false);
     }
-  }, [currentPage, debouncedSearch, selectedTag, selectedCompanySlug, activeView, showAllKinds]);
+  }, [currentPage, debouncedSearch, selectedTag, selectedCompanySlug, selectedCategory, activeView, showAllKinds]);
 
   const fetchGlobalStats = useCallback(async () => {
     try {
@@ -294,6 +295,9 @@ export const EditorialEngFeedDashboard: React.FC = () => {
           selectedCategory={selectedCategory}
           setSelectedCategory={(cat) => {
             setSelectedCategory(cat);
+            // A chosen blog from another category would leave nothing to show
+            const selectedBlog = companies.find((c) => c.slug === selectedCompanySlug);
+            if (cat && selectedBlog && selectedBlog.category !== cat) setSelectedCompanySlug(null);
             setCurrentPage(1);
           }}
           selectedTag={selectedTag}

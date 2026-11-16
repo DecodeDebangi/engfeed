@@ -96,6 +96,9 @@ async function main() {
     check('search input with symbols is handled safely', odd.status === 200, odd.status);
     const symbolsOnly = await getArticles(get(`/api/articles?company=${ACTIVE_SLUG}&search=${encodeURIComponent('!!! ***')}`));
     check('a search of only symbols returns nothing rather than an error', symbolsOnly.status === 200 && (await symbolsOnly.json()).data.length === 0);
+    check('a category filter returns the posts of blogs in that category', (await list('limit=10&category=Test')).data.length === 4);
+    check('a category with no blogs returns nothing', (await list('limit=10&category=No%20such%20category')).data.length === 0);
+    check('search respects the category filter', (await searchIds('caching')).length === 2 && (await list('limit=10&category=Fintech&search=caching')).data.length === 0);
     check('a tag filter returns only posts with that tag', (await list('limit=10&tag=Security')).data.length === 0);
 
     if (redis) {

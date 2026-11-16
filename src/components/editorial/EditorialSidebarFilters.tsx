@@ -56,9 +56,12 @@ export const EditorialSidebarFilters: React.FC<EditorialSidebarFiltersProps> = (
 
   const isNight = themeMode === 'night';
 
-  const filteredCompanies = companies.filter((c) =>
-    c.name.toLowerCase().includes(companySearch.toLowerCase()) ||
-    c.category.toLowerCase().includes(companySearch.toLowerCase())
+  // With a category chosen, the blog list shows only that category's blogs
+  const filteredCompanies = companies.filter(
+    (c) =>
+      (!selectedCategory || c.category === selectedCategory) &&
+      (c.name.toLowerCase().includes(companySearch.toLowerCase()) ||
+        c.category.toLowerCase().includes(companySearch.toLowerCase()))
   );
 
   const activeFiltersCount =
