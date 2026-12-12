@@ -119,12 +119,19 @@
   description: AlphaFold, Gemini foundation models, reinforcement learning, and scientific AI.
   rssUrl: https://deepmind.google/blog/rss.xml
 
-- name: Anthropic Research
+- name: Anthropic Engineering
   slug: anthropic
-  websiteUrl: https://www.anthropic.com/news
+  websiteUrl: https://www.anthropic.com/engineering
   category: AI & ML
-  description: Claude foundation models, constitutional AI, mechanistic interpretability, and AI safety research.
-  rssUrl: https://conoro.github.io/anthropic-engineering-rss-feed/anthropic_engineering_rss.xml
+  description: How Anthropic builds Claude, Claude Code and agents, from tool use and context engineering to evals and postmortems.
+  rssUrl: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml
+
+- name: Anthropic Research
+  slug: anthropic-research
+  websiteUrl: https://www.anthropic.com/research
+  category: AI & ML
+  description: Interpretability, alignment and AI safety research from Anthropic.
+  rssUrl: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml
 
 - name: Anyscale Blog
   slug: anyscale
