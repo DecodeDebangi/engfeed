@@ -505,3 +505,45 @@
   websiteUrl: https://nullprogram.com/blog
   category: DevTools
   description: Deep dives into C programming, compiler internals, algorithms, and software development tools.
+
+- name: Grab Tech
+  slug: grab
+  websiteUrl: https://engineering.grab.com
+  category: Big Tech
+  description: How Southeast Asia's superapp builds ads, maps, payments and AI agents at scale.
+  rssUrl: https://engineering.grab.com/feed.xml
+
+- name: HubSpot Engineering
+  slug: hubspot
+  websiteUrl: https://product.hubspot.com/blog/topic/engineering
+  category: Big Tech
+  description: Agent harnesses, data platforms and HDFS internals, plus HubSpot's public incident reports.
+  rssUrl: https://hubspot.engineering/rss.xml
+
+- name: Snap Engineering
+  slug: snap
+  websiteUrl: https://eng.snap.com/blog
+  category: Big Tech
+  description: Native UI frameworks, large recommendation models and AR graphics behind Snapchat.
+  rssUrl: https://eng.snap.com/feed
+
+- name: Gusto Engineering
+  slug: gusto
+  websiteUrl: https://engineering.gusto.com
+  category: Fintech
+  description: API governance, AI-assisted development and the payroll platform behind Gusto.
+  rssUrl: https://engineering.gusto.com/feed
+
+- name: Zoom Developer Blog
+  slug: zoom
+  websiteUrl: https://developers.zoom.us/blog
+  category: DevTools
+  description: Building on Zoom's Video SDK, realtime media streams and APIs, with code walkthroughs.
+  rssUrl: https://developers.zoom.us/blog/rss.xml
+
+- name: LY Corporation Tech
+  slug: lycorp
+  websiteUrl: https://techblog.lycorp.co.jp/en
+  category: Big Tech
+  description: Engineering at the company behind LINE and Yahoo! JAPAN, from private cloud to content moderation models.
+  rssUrl: https://techblog.lycorp.co.jp/en/feed/index.xml
