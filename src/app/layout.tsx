@@ -1,7 +1,23 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import { siteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl()),
+  openGraph: {
+    type: 'website',
+    siteName: 'EngFeed',
+    title: 'EngFeed: engineering posts from top company blogs',
+    description:
+      'Engineering posts from company engineering blogs, with announcements, hiring and marketing posts filtered out.',
+    url: '/',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'EngFeed: engineering posts from top company blogs',
+    description:
+      'Engineering posts from company engineering blogs, with announcements, hiring and marketing posts filtered out.',
+  },
   alternates: {
     types: { 'application/rss+xml': [{ url: '/feed.xml', title: 'EngFeed: engineering posts' }] },
   },

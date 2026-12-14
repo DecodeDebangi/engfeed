@@ -8,6 +8,7 @@
 
 - name: Netflix TechBlog
   slug: netflix
+  logoUrl: 'https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2016.png'
   websiteUrl: https://netflixtechblog.com
   category: Big Tech
   description: Learn about Netflix’s engineering culture, streaming architecture, and open source tools.
@@ -26,6 +27,7 @@
 
 - name: Airbnb Tech
   slug: airbnb
+  logoUrl: 'https://a0.muscache.com/airbnb/static/icons/apple-touch-icon-76x76-3b313d93b1b5823293524b9764352ac9.png'
   websiteUrl: https://medium.com/airbnb-engineering
   category: Big Tech
   description: Data science, design systems, machine learning, and frontend innovations at Airbnb.
@@ -83,6 +85,7 @@
 
 - name: Pinterest Engineering
   slug: pinterest
+  logoUrl: 'https://s.pinimg.com/webapp/logo_transparent_144x144-3da7a67b.png'
   websiteUrl: https://medium.com/pinterest-engineering
   category: Big Tech
   description: Visual search, pin graph algorithms, multi-billion item indexing, and machine learning.
@@ -204,12 +207,14 @@
 
 - name: Instacart Tech
   slug: instacart
+  logoUrl: 'https://www.instacart.com/assets/beetstrap/brand/2023/half-carrot@3x-23fee52edc148279c7534cfa295cf5b66b0784f7383e31d067665b9f271f2732.png'
   websiteUrl: https://tech.instacart.com
   category: Big Tech
   description: Grocery catalog search engines, batching algorithms, data platform, and iOS/Android tech.
 
 - name: Lyft Engineering
   slug: lyft
+  logoUrl: 'https://www.lyft.com/favicon.ico'
   websiteUrl: https://eng.lyft.com
   category: Big Tech
   description: Envoy proxy origins, ride pricing algorithms, mapping engines, and mobile performance.
@@ -285,6 +290,7 @@
 
 - name: Deezer I/O
   slug: deezer
+  logoUrl: 'https://cdn-files.dzcdn.net/cache/images/common/favicon/apple-touch-icon.dc494e31ef5f888a087a.png'
   websiteUrl: https://deezer.io/
   category: Big Tech
   description: Audio processing, music recommendation algorithms, mobile development, and backend scaling.
@@ -305,12 +311,14 @@
 
 - name: Etsy (Code as Craft)
   slug: etsy
+  logoUrl: 'https://www.etsy.com/favicon.ico'
   websiteUrl: https://codeascraft.com/
   category: Big Tech
   description: Continuous deployment, search infrastructure, machine learning, and engineering culture at Etsy.
 
 - name: Expedia Group Tech
   slug: expedia
+  logoUrl: 'https://www.expediagroup.com/favicon.ico'
   websiteUrl: https://medium.com/expedia-group-tech
   category: Big Tech
   description: Travel platform engineering, cloud infrastructure, AI travel search, and microfrontends.
@@ -351,6 +359,7 @@
 
 - name: Just Eat Takeaway Tech
   slug: just-eat
+  logoUrl: 'https://s205.q4cdn.com/266311280/files/favicon.png'
   websiteUrl: https://tech.just-eat.com/
   category: Big Tech
   description: Global food marketplace engineering, event-driven architecture, Swift iOS apps, and cloud infrastructure.
@@ -396,6 +405,7 @@
 
 - name: Prezi Engineering
   slug: prezi
+  logoUrl: 'https://prezi.com/favicon.ico'
   websiteUrl: https://medium.com/prezi-engineering
   category: DevTools
   description: Infinite canvas rendering, WebGL performance, video presentation tech, and frontend architecture.
@@ -421,6 +431,7 @@
 
 - name: Strava Engineering
   slug: strava
+  logoUrl: 'https://d3nn82uaxijpm6.cloudfront.net/apple-touch-icon-180x180.png?v=dLlWydWlG8'
   websiteUrl: https://medium.com/strava-engineering/
   category: Big Tech
   description: GPS route processing, segment matching algorithms, social fitness graph, and mobile engineering.
@@ -453,6 +464,7 @@
 
 - name: Zendesk Engineering
   slug: zendesk
+  logoUrl: 'https://d1eipm3vz40hy0.cloudfront.net/images/logos/favicons/zendesk-favicon.ico'
   websiteUrl: https://medium.com/zendesk-engineering
   category: DevTools
   description: Customer service platform tech, ticket indexing, Ruby/Go microservices, and cloud security.
@@ -523,6 +535,7 @@
 
 - name: Gusto Engineering
   slug: gusto
+  logoUrl: 'https://gusto.com/favicon.ico'
   websiteUrl: https://engineering.gusto.com
   category: Fintech
   description: API governance, AI-assisted development and the payroll platform behind Gusto.
