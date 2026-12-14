@@ -1,7 +1,16 @@
+import { createHash, timingSafeEqual } from 'crypto';
 import { NextRequest, NextResponse } from 'next/server';
 import { syncAllFeeds, syncCompanyFeedOnce } from '@/lib/ingestion';
 
 export const dynamic = 'force-dynamic';
+
+// Compares in constant time, so response timing can't reveal how much of the key matched.
+// Hashing first gives both sides the same length, which timingSafeEqual requires.
+function keysMatch(provided: string | undefined, expected: string): boolean {
+  if (!provided) return false;
+  const digest = (value: string) => createHash('sha256').update(value).digest();
+  return timingSafeEqual(digest(provided), digest(expected));
+}
 
 
 export async function POST(request: NextRequest) {
@@ -17,8 +26,7 @@ export async function POST(request: NextRequest) {
     const { searchParams } = new URL(request.url);
     const providedKey = request.headers.get('authorization')?.replace('Bearer ', '').trim();
 
-    // Secure authorization check
-    if (providedKey !== adminKey) {
+    if (!keysMatch(providedKey, adminKey)) {
       return NextResponse.json(
         { success: false, error: 'Unauthorized: Invalid Admin API Key' },
         { status: 401 }

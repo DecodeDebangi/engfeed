@@ -64,8 +64,8 @@ model Article {
   readTime    Int       @default(3) // in minutes
   tags        String[]  // Tech tags e.g. ["AI", "Architecture", "Distributed Systems"]
   viewsCount  Int       @default(0)
-  // Full-text search: a stored, generated column (title weighted above summary). Prisma can't declare
-  // generated columns, so prisma/search.sql turns it into one; run `npm run db:search` after `db push`.
+  // Full-text search (title weighted above summary). A trigger from prisma/search.sql fills it on every
+  // insert and edit, since Prisma can't declare one; run `npm run db:search` after `db push`.
   searchVector Unsupported("tsvector")?
   kind        ArticleKind? // null until classified
   classifiedAt DateTime?
