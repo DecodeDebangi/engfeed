@@ -541,3 +541,10 @@
   category: Big Tech
   description: Engineering at the company behind LINE and Yahoo! JAPAN, from private cloud to content moderation models.
   rssUrl: https://techblog.lycorp.co.jp/en/feed/index.xml
+
+- name: gardenweb
+  slug: gardenweb
+  websiteUrl: https://napcakes.nekoweb.org/posts
+  category: DevTools
+  description: Deep dives into low-level systems programming, memory management, and compiler implementation.
+  rssUrl: https://napcakes.nekoweb.org/atom.xml
