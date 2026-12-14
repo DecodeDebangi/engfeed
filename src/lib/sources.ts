@@ -10,7 +10,7 @@ export interface FeedSource {
   description?: string;
   // Set this only when discovery picks the wrong feed; it pins the feed to this URL
   rssUrl?: string;
-  // Set this only when the site's own icon isn't suitable
+  // Set this only when the site's own icon isn't suitable; an empty string shows the blog's initial instead
   logoUrl?: string;
 }
 

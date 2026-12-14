@@ -214,7 +214,7 @@
 
 - name: Lyft Engineering
   slug: lyft
-  logoUrl: 'https://www.lyft.com/favicon.ico'
+  logoUrl: '' # lyft.com has no usable icon file, so show the initial
   websiteUrl: https://eng.lyft.com
   category: Big Tech
   description: Envoy proxy origins, ride pricing algorithms, mapping engines, and mobile performance.
@@ -535,7 +535,7 @@
 
 - name: Gusto Engineering
   slug: gusto
-  logoUrl: 'https://gusto.com/favicon.ico'
+  logoUrl: '' # gusto.com blocks other sites from loading its icon, so show the initial
   websiteUrl: https://engineering.gusto.com
   category: Fintech
   description: API governance, AI-assisted development and the payroll platform behind Gusto.

@@ -30,7 +30,7 @@ async function main() {
 
     const fields = {
       name: source.name,
-      logoUrl,
+      logoUrl: logoUrl || null, // an empty logoUrl in sources.yaml means "show the initial"
       rssUrl,
       rssUrlPinned: Boolean(source.rssUrl),
       websiteUrl: source.websiteUrl,
