@@ -363,12 +363,6 @@
   description: Publishing engine, rich text editor tech, article recommendation algorithms, and backend architecture.
   rssUrl: https://medium.com/feed/medium-eng
 
-- name: Mews Developers
-  slug: mews
-  websiteUrl: https://developers.mews.com/blog/
-  category: DevTools
-  description: Hospitality cloud APIs, property management platform tech, payments processing, and C#/.NET.
-
 - name: ngrok Blog
   slug: ngrok
   websiteUrl: https://ngrok.com/blog

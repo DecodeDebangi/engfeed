@@ -1,6 +1,6 @@
 # EngFeed
 
-A reader for 85 engineering blogs that shows the engineering posts and hides the product announcements, hiring posts and marketing that make up most of what those blogs publish.
+A reader for 84 engineering blogs that shows the engineering posts and hides the product announcements, hiring posts and marketing that make up most of what those blogs publish.
 
 **Live: https://engfeed.vercel.app** · [![Tests](https://github.com/DecodeDebangi/engfeed/actions/workflows/test.yml/badge.svg)](https://github.com/DecodeDebangi/engfeed/actions/workflows/test.yml)
 
