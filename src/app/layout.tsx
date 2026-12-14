@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   },
   title: 'EngFeed - Top Engineering Blogs Aggregator & Reader Dashboard',
   description:
-    'EngFeed is a reader for top engineering blogs including Netflix, Meta, Cloudflare, Uber, Stripe, Airbnb, GitHub, OpenAI, and Vercel.',
+    'EngFeed is a reader for top engineering blogs including Netflix, Meta, Cloudflare, Stripe, Airbnb, GitHub, OpenAI, Anthropic and Vercel.',
   keywords: [
     'engineering blogs',
     'tech blogs',

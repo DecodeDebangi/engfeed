@@ -234,6 +234,25 @@ export const EditorialSidebarFilters: React.FC<EditorialSidebarFiltersProps> = (
           )}
         </div>
 
+        <div className={`text-[11px] leading-relaxed space-y-2 pt-4 border-t ${isNight ? 'text-stone-400 border-stone-800' : 'text-slate-600 border-stone-300'}`}>
+          <p>
+            No account needed: bookmarks and read marks are tied to an anonymous cookie in this browser. Nothing
+            else about you is stored.
+          </p>
+          <p>
+            Every post belongs to its author and links to the original. A blog owner who wants theirs removed can{' '}
+            <a
+              href="https://github.com/DecodeDebangi/engfeed/issues"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              open an issue
+            </a>
+            .
+          </p>
+        </div>
+
       </div>
     </aside>
   );

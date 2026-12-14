@@ -1,6 +1,6 @@
 # EngFeed
 
-A reader for 74 engineering blogs that shows the engineering posts and hides the product announcements, hiring posts and marketing that make up most of what those blogs publish.
+A reader for 79 engineering blogs that shows the engineering posts and hides the product announcements, hiring posts and marketing that make up most of what those blogs publish.
 
 **Live: https://engfeed.vercel.app** · [![Tests](https://github.com/DecodeDebangi/engfeed/actions/workflows/test.yml/badge.svg)](https://github.com/DecodeDebangi/engfeed/actions/workflows/test.yml)
 
@@ -8,7 +8,7 @@ A reader for 74 engineering blogs that shows the engineering posts and hides the
 
 Company blogs mix deep technical write-ups with launch notes and customer stories. EngFeed polls every blog in a curated list, and an LLM labels each post as engineering, announcement, careers or marketing, so the feed can show only the engineering ones. One tick box brings the rest back, and search and saved posts always show everything. The filtered feed is also available as RSS, for the whole feed or one topic.
 
-> Status: running in production. Feeds sync every 2 hours through GitHub Actions; about two thirds of the 11,500 stored articles had been classified on 2026-11-12, and the rest are being worked through at up to 1,000 per run.
+> Status: running in production. Feeds sync every 2 hours through GitHub Actions; on 2026-12-14 the site held 13,100 articles, and new posts are classified within a few hours of arriving.
 
 ## How it works
 
@@ -128,6 +128,11 @@ npm run test:api        # API routes, filters, search, per-visitor bookmarks, ad
 ```
 
 The suites create temporary records and remove them afterwards, so they never touch real articles; `test:sync` and `test:classify` use a local stand-in server instead of real feeds or a real LLM, and `test:alerts` a stand-in for the GitHub API.
+
+## Privacy and content
+
+- There are no accounts. Bookmarks and read marks are tied to an anonymous random ID in an httpOnly cookie (`engfeed_visitor`); nothing else about visitors is stored, and there are no analytics.
+- Every post belongs to its author. EngFeed shows what each blog publishes in its own RSS feed and links every post to the original. If you run a blog and want it removed, [open an issue](https://github.com/DecodeDebangi/engfeed/issues) and it will be taken out of `sources.yaml`.
 
 ## License
 
