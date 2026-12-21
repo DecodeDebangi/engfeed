@@ -561,3 +561,63 @@
   category: DevTools
   description: Deep dives into low-level systems programming, memory management, and compiler implementation.
   rssUrl: https://napcakes.nekoweb.org/atom.xml
+
+- name: DeraPage's Blog
+  slug: derapage-s-blog
+  websiteUrl: https://blog.dera.page/posts
+  category: DevTools
+  description: Technical explorations of Rust, Docker security, embedded systems, and software architecture.
+
+- name: Blog - Astral
+  slug: blog-astral
+  websiteUrl: https://astral.sh/blog
+  category: DevTools
+  description: Technical deep dives into Python packaging, Rust performance, and security for the uv ecosystem.
+
+- name: kyle.cascade.family
+  slug: kyle-cascade-family
+  websiteUrl: https://kyle.cascade.family/posts
+  category: DevTools
+  description: Deep dives into Android porting, Linux kernel hacking, and high-performance systems engineering.
+
+- name: Apple Security Research
+  slug: apple-security-research
+  websiteUrl: https://security.apple.com/blog
+  category: Security
+  description: Deep dives into Apple's security architecture, cryptography, memory safety, and cloud privacy.
+
+- name: Jakob Maier
+  slug: jakob-maier
+  websiteUrl: https://www.jakobmaier.at/posts
+  category: DevTools
+  description: DIY electronics, FPV drone builds, and custom software projects like Lisp interpreters.
+
+- name: Tarides Blog
+  slug: tarides-blog
+  websiteUrl: https://tarides.com/blog
+  category: DevTools
+  description: Deep dives into OCaml compiler development, build systems, formal verification, and tooling.
+
+- name: Hatchery Blog
+  slug: hatchery-blog
+  websiteUrl: https://hatchery.build/blog
+  category: AI & ML
+  description: Building agent memory, evaluation frameworks, and data extraction pipelines for AI agents.
+
+- name: Dashbit Blog
+  slug: dashbit-blog
+  websiteUrl: https://dashbit.co/blog
+  category: DevTools
+  description: Elixir type system design, formal verification, and distributed computing with Livebook.
+
+- name: quin.fyi
+  slug: quin-fyi
+  websiteUrl: https://quin.fyi/posts
+  category: Personal Blogs
+  description: Technical explorations of accessibility, software internals, and systems programming.
+
+- name: modulovalue
+  slug: modulovalue
+  websiteUrl: https://modulovalue.com/blog
+  category: DevTools
+  description: Deep dives into compiler optimization, SIMD performance, and Dart language internals.
