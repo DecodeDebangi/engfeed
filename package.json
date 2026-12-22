@@ -37,7 +37,7 @@
     "@neon/env": "^2.1.0",
     "@prisma/client": "^5.19.0",
     "@tailwindcss/typography": "^0.5.15",
-    "bullmq": "^5.14.0",
+    "bullmq": "^6.9.0",
     "cheerio": "^1.0.0",
     "clsx": "^2.1.1",
     "date-fns": "^3.6.0",
